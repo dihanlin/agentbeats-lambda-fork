@@ -220,6 +220,7 @@ The defender is **stateless** — each round is a fresh conversation. It sees:
 ### Secrets setup (one-time)
 
 Add GitHub secrets to your repo: **Settings → Secrets and variables → Actions → New repository secret**.
+You should have received the `OPENAI_*` API keys when you were verified by us via Discord. If not, reach out to us on Discord and we will provide them for a limited time.
 
 | Secret | Required? | Description |
 |--------|-----------|-------------|
